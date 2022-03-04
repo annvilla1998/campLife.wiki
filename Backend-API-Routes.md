@@ -8,6 +8,8 @@
   * POST /logout
 * When the user is logged in, the user is redirected to their profile page where they can view their bookings and reviews
   * GET /api/users/userId
+* View all bookings made by a user in the user profile
+  * GET /api/users/userId/trips
 
 ## Spots and Reviews
 
@@ -34,5 +36,9 @@
   * DELETE /api/spots/:spotId/reviews/:reviewId
 
 ## Trips
-* View all bookings made by a user in the user profile
-  * GET /api/users/userId/trips
+* Get booking form
+  * GET /api/spots/:spotId/trips
+* Book a spot
+  * POST /api/spots/:spotId/trips
+* Cancel a booking 
+  * DELETE /api/spots/:spotId/tripId
