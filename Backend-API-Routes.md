@@ -11,34 +11,34 @@
 * View all bookings made by a user in the user profile
   * GET /api/users/userId/trips
 
-## Spots and Reviews
+## Sites and Reviews
 
-### Spots
-* View all spots
-  * GET /api/spots
+### Sites
+* View all sites
+  * GET /api/sites
 * View one spot details
-  * GET /api/spots/:spotId
+  * GET /api/sites/:siteId
 * Host a spot 
-  * POST /api/spots
+  * POST /api/sites
 * Edit a spot
-  * PATCH /api/spots/:spotId
-* Delete a spot
-  * DELETE /api/spots/:spotId
+  * PATCH /api/sites/:siteId
+* Delete a site
+  * DELETE /api/sites/:siteId
 
 ### Reviews
-* View all reviews for a specific spot
-  * GET /api/spots/:spotId/reviews
+* View all reviews for a specific site
+  * GET /api/sites/:siteId/reviews
 * Post a new review
-  * POST /api/spots/:spotId/reviews
+  * POST /api/sites/:siteId/reviews
 * Edit an existing review if the user is the owner
-  * PATCH /api/spots/:spotId/reviews/:reviewId
+  * PATCH /api/sites/:siteId/reviews/:reviewId
 * Delete an existing review if the user is the owner
-  * DELETE /api/spots/:spotId/reviews/:reviewId
+  * DELETE /api/sites/:siteId/reviews/:reviewId
 
 ## Trips
 * Get booking form
-  * GET /api/spots/:spotId/trips
-* Book a spot
-  * POST /api/spots/:spotId/trips
+  * GET /api/sites/:siteId/trips
+* Book a site
+  * POST /api/sites/:siteId/trips
 * Cancel a booking 
-  * DELETE /api/spots/:spotId/tripId
+  * DELETE /api/sites/:siteId/tripId
