@@ -21,7 +21,7 @@
 * Host a spot 
   * POST /api/sites
 * Edit a spot
-  * PUT /api/sites/:siteId
+  * PATCH /api/sites/:siteId
 * Delete a site
   * DELETE /api/sites/:siteId
 
@@ -31,7 +31,7 @@
 * Post a new review
   * POST /api/sites/:siteId/reviews
 * Edit an existing review if the user is the owner
-  * PUT /api/sites/:siteId/reviews/:reviewId
+  * PATCH /api/sites/:siteId/reviews/:reviewId
 * Delete an existing review if the user is the owner
   * DELETE /api/sites/:siteId/reviews/:reviewId
 
